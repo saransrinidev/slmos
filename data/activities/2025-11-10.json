@@ -1,0 +1,150 @@
+{
+  "date": "2025-11-10",
+  "app_activities": [
+    {
+      "id": "6a74afc4-abc3-4c6a-bf13-a6425a5c4151",
+      "app_name": "",
+      "window_title": "",
+      "start_time": "2025-11-10T13:27:07.311136",
+      "end_time": "2025-11-10T13:54:17.959557",
+      "duration_seconds": 1630,
+      "process_id": 14224532,
+      "category": "other"
+    },
+    {
+      "id": "81f0a3c0-f6d3-45c2-b48e-e0ad15b84961",
+      "app_name": "SaranSrinivasanAicte  -  Compatibility Mode - Word",
+      "window_title": "SaranSrinivasanAicte  -  Compatibility Mode - Word",
+      "start_time": "2025-11-10T13:54:17.950831",
+      "end_time": "2025-11-10T13:54:34.706150",
+      "duration_seconds": 16,
+      "process_id": 133594,
+      "category": "other"
+    },
+    {
+      "id": "e3db90f1-2ac7-41d8-b274-8c94451398ab",
+      "app_name": "Task Switching",
+      "window_title": "Task Switching",
+      "start_time": "2025-11-10T13:54:34.707864",
+      "end_time": "2025-11-10T13:54:57.903346",
+      "duration_seconds": 23,
+      "process_id": 1245836,
+      "category": "other"
+    },
+    {
+      "id": "04c83491-1372-4ce3-8a9d-bfca340c490b",
+      "app_name": "SaranSrinivasanAicte  -  Compatibility Mode - Word",
+      "window_title": "SaranSrinivasanAicte  -  Compatibility Mode - Word",
+      "start_time": "2025-11-10T13:54:17.964271",
+      "end_time": "2025-11-10T13:54:32.426299",
+      "duration_seconds": 14,
+      "process_id": 133594,
+      "category": "other"
+    },
+    {
+      "id": "ce3d362d-f689-4424-87b3-bf97471d1c47",
+      "app_name": "Task Switching",
+      "window_title": "Task Switching",
+      "start_time": "2025-11-10T13:54:32.435064",
+      "end_time": "2025-11-10T13:55:41.827765",
+      "duration_seconds": 69,
+      "process_id": 1245836,
+      "category": "other"
+    },
+    {
+      "id": "29028f6f-1d6d-4112-a77a-1e44438c7c21",
+      "app_name": "page.tsx - LLM-OS - Cursor",
+      "window_title": "page.tsx - LLM-OS - Cursor",
+      "start_time": "2025-11-10T13:54:57.914649",
+      "end_time": "2025-11-10T13:55:54.044349",
+      "duration_seconds": 56,
+      "process_id": 198478,
+      "category": "other"
+    },
+    {
+      "id": "31e5870b-d2e1-4b37-b185-b3b836868a5a",
+      "app_name": "SaranSrinivasanAicte  -  Compatibility Mode - Word",
+      "window_title": "SaranSrinivasanAicte  -  Compatibility Mode - Word",
+      "start_time": "2025-11-10T13:55:54.055881",
+      "end_time": "2025-11-10T13:56:16.440789",
+      "duration_seconds": 22,
+      "process_id": 133594,
+      "category": "other"
+    },
+    {
+      "id": "b9e34488-cd56-457d-af25-f2da1e08cb65",
+      "app_name": "SaranSrinivasanAicte  -  Compatibility Mode - Word",
+      "window_title": "SaranSrinivasanAicte  -  Compatibility Mode - Word",
+      "start_time": "2025-11-10T13:55:41.845284",
+      "end_time": "2025-11-10T13:57:01.368800",
+      "duration_seconds": 79,
+      "process_id": 133594,
+      "category": "other"
+    },
+    {
+      "id": "e2f41346-88bd-4aa7-9584-bd68b4e91abe",
+      "app_name": "WhatsApp",
+      "window_title": "WhatsApp",
+      "start_time": "2025-11-10T13:56:55.330280",
+      "end_time": "2025-11-10T13:57:16.407547",
+      "duration_seconds": 21,
+      "process_id": 199020,
+      "category": "other"
+    },
+    {
+      "id": "0f423bd0-95e6-47a8-a457-0825fb08ea9b",
+      "app_name": "Task Switching",
+      "window_title": "Task Switching",
+      "start_time": "2025-11-10T13:57:18.998147",
+      "end_time": "2025-11-10T13:57:38.673467",
+      "duration_seconds": 19,
+      "process_id": 1245836,
+      "category": "other"
+    },
+    {
+      "id": "a5311712-3136-434b-8e08-bf4d5f8993b8",
+      "app_name": "WhatsApp",
+      "window_title": "WhatsApp",
+      "start_time": "2025-11-10T13:57:01.389037",
+      "end_time": "2025-11-10T13:58:34.966213",
+      "duration_seconds": 93,
+      "process_id": 199020,
+      "category": "other"
+    },
+    {
+      "id": "baaa0d68-058e-44eb-962b-c7ebdfdef7e6",
+      "app_name": "page.tsx - LLM-OS - Cursor",
+      "window_title": "page.tsx - LLM-OS - Cursor",
+      "start_time": "2025-11-10T13:58:34.978096",
+      "end_time": "2025-11-10T14:05:37.626175",
+      "duration_seconds": 422,
+      "process_id": 198478,
+      "category": "other"
+    },
+    {
+      "id": "a1c05845-8eb5-454a-9cbc-5bebac5cb5cd",
+      "app_name": "page.tsx - LLM-OS - Cursor",
+      "window_title": "page.tsx - LLM-OS - Cursor",
+      "start_time": "2025-11-10T13:58:19.652732",
+      "end_time": "2025-11-10T14:05:51.766225",
+      "duration_seconds": 452,
+      "process_id": 198478,
+      "category": "other"
+    },
+    {
+      "id": "718a4180-07b3-425e-8584-dab33a147edc",
+      "app_name": "page.tsx - LLM-OS - Cursor",
+      "window_title": "page.tsx - LLM-OS - Cursor",
+      "start_time": "2025-11-10T14:06:54.554272",
+      "end_time": "2025-11-10T14:07:21.399453",
+      "duration_seconds": 26,
+      "process_id": 198478,
+      "category": "other"
+    }
+  ],
+  "tab_activities": [],
+  "metadata": {
+    "total_active_time": 0,
+    "last_updated": "2025-11-10T14:07:21.443814"
+  }
+}

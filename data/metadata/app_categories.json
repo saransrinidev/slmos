@@ -1,0 +1,41 @@
+{
+  "work_apps": [
+    "code",
+    "visual studio code",
+    "pycharm",
+    "excel",
+    "outlook",
+    "teams",
+    "notepad",
+    "notepad++"
+  ],
+  "entertainment_apps": [
+    "spotify",
+    "discord",
+    "steam",
+    "vlc"
+  ],
+  "browser_apps": [
+    "chrome",
+    "firefox",
+    "edge",
+    "msedge"
+  ],
+  "research_patterns": [
+    "stackoverflow.com",
+    "docs.python.org",
+    "github.com",
+    "wikipedia.org",
+    "*.edu"
+  ],
+  "entertainment_patterns": [
+    "youtube.com",
+    "netflix.com",
+    "twitch.tv",
+    "reddit.com",
+    "twitter.com",
+    "x.com",
+    "instagram.com",
+    "facebook.com"
+  ]
+}

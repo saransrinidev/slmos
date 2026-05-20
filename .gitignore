@@ -1,0 +1,51 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.ruff_cache
+.pytest_cache
+
+# Virtual environments
+.venv
+.env
+notebook.ipynb
+__pycache__
+
+
+**/node_modules/
+**/package-lock.json
+
+# Frontend build artifacts
+**/frontend-build/
+desktop-app/frontend-build/
+frontend/.next/
+frontend/out/
+frontend/.swc/
+frontend/build/
+frontend/dist/
+frontend/.cache/
+frontend/.nuxt/
+frontend/.turbo/
+frontend/.vercel/
+frontend/.svelte-kit/
+/desktop
+
+# Logs
+*.log
+logs/
+app.log
+
+# API Keys (should never be committed)
+config/api_keys.json
+
+# Cache directories
+cache/
+.cache/
+
+# Electron build artifacts
+desktop-app/dist/
+desktop-app/build/
+desktop-app/.cache/

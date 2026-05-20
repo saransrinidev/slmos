@@ -1,0 +1,423 @@
+{
+  "date": "2025-11-10",
+  "screenshots": [
+    {
+      "id": "1762748449.131902",
+      "filename": "09-50-48.png",
+      "file_path": "C:\\Users\\DELL\\Desktop\\LLM-OS\\data\\screenshots\\2025-11-10\\09-50-48.png",
+      "timestamp": "2025-11-10T09:50:48.753335",
+      "file_size_bytes": 293340
+    },
+    {
+      "id": "1762748448.753335",
+      "filename": "09-50-48.png",
+      "file_path": "C:\\Users\\DELL\\Desktop\\LLM-OS\\data\\screenshots\\2025-11-10\\09-50-48.png",
+      "timestamp": "2025-11-10T09:50:48.753335",
+      "app_name": null,
+      "window_title": null,
+      "ai_analysis": "```json\n{\n    \"activity_category\": \"work\",\n    \"focus_score\": 85,\n    \"description\": \"User is working in a code editor (likely VS Code) on a project called LLM-OS. They are viewing and editing TypeScript/JavaScript code related to voice mode functionality in a chat application. The presence of a terminal window showing build/initialization processes further indicates active development and debugging. The 'Changes' panel on the left suggests version control activity (likely Git).\"\n}\n```",
+      "activity_category": "work",
+      "focus_score": 85,
+      "file_size_bytes": 293340
+    },
+    {
+      "id": "1762752218.0342114",
+      "filename": "10-53-37.png",
+      "file_path": "C:\\Users\\DELL\\Desktop\\LLM-OS\\data\\screenshots\\2025-11-10\\10-53-37.png",
+      "timestamp": "2025-11-10T10:53:37.898697",
+      "file_size_bytes": 113300
+    },
+    {
+      "id": "1762752217.898697",
+      "filename": "10-53-37.png",
+      "file_path": "C:\\Users\\DELL\\Desktop\\LLM-OS\\data\\screenshots\\2025-11-10\\10-53-37.png",
+      "timestamp": "2025-11-10T10:53:37.898697",
+      "app_name": null,
+      "window_title": null,
+      "ai_analysis": "```json\n{\n    \"activity_category\": \"browsing\",\n    \"focus_score\": 30,\n    \"description\": \"The user is viewing a captive portal login page, likely for a public Wi-Fi network. The page shows login information, including IP address, login time, and data usage. The user can choose to continue browsing or logout.\"\n}\n```",
+      "activity_category": "browsing",
+      "focus_score": 30,
+      "file_size_bytes": 113300
+    },
+    {
+      "id": "1762752266.7110977",
+      "filename": "10-54-25.png",
+      "file_path": "C:\\Users\\DELL\\Desktop\\LLM-OS\\data\\screenshots\\2025-11-10\\10-54-25.png",
+      "timestamp": "2025-11-10T10:54:25.991341",
+      "file_size_bytes": 202106
+    },
+    {
+      "id": "1762752265.991341",
+      "filename": "10-54-25.png",
+      "file_path": "C:\\Users\\DELL\\Desktop\\LLM-OS\\data\\screenshots\\2025-11-10\\10-54-25.png",
+      "timestamp": "2025-11-10T10:54:25.991341",
+      "app_name": null,
+      "window_title": null,
+      "ai_analysis": "```json\n{\n    \"activity_category\": \"communication\",\n    \"focus_score\": 70,\n    \"description\": \"The user is interacting with a chat application named 'Yuki AI' hosted locally. They have sent the message 'hi' and the application is currently 'Thinking...'. The user's focus is moderate, as they are engaged in a conversation but awaiting a response.\"\n}\n```",
+      "activity_category": "communication",
+      "focus_score": 70,
+      "file_size_bytes": 202106
+    },
+    {
+      "id": "1762752291.2678263",
+      "filename": "10-54-50.png",
+      "file_path": "C:\\Users\\DELL\\Desktop\\LLM-OS\\data\\screenshots\\2025-11-10\\10-54-50.png",
+      "timestamp": "2025-11-10T10:54:50.789195",
+      "file_size_bytes": 228103
+    },
+    {
+      "id": "1762752290.789195",
+      "filename": "10-54-50.png",
+      "file_path": "C:\\Users\\DELL\\Desktop\\LLM-OS\\data\\screenshots\\2025-11-10\\10-54-50.png",
+      "timestamp": "2025-11-10T10:54:50.789195",
+      "app_name": null,
+      "window_title": null,
+      "ai_analysis": "```json\n{\n    \"activity_category\": \"communication\",\n    \"focus_score\": 70,\n    \"description\": \"User is interacting with a chatbot named Yuki AI. They have sent a message 'hi' and the bot has responded with 'Hello! How can I help you today?'. The bot also seems to be able to execute commands, as it has been instructed to 'open chrome, open youtube.com and search for minecraft videos, open the first video'.\"\n}\n```",
+      "activity_category": "communication",
+      "focus_score": 70,
+      "file_size_bytes": 228103
+    },
+    {
+      "id": "1762752521.087406",
+      "filename": "10-58-40.png",
+      "file_path": "C:\\Users\\DELL\\Desktop\\LLM-OS\\data\\screenshots\\2025-11-10\\10-58-40.png",
+      "timestamp": "2025-11-10T10:58:40.882634",
+      "file_size_bytes": 190393
+    },
+    {
+      "id": "1762752520.882634",
+      "filename": "10-58-40.png",
+      "file_path": "C:\\Users\\DELL\\Desktop\\LLM-OS\\data\\screenshots\\2025-11-10\\10-58-40.png",
+      "timestamp": "2025-11-10T10:58:40.882634",
+      "app_name": null,
+      "window_title": null,
+      "ai_analysis": "```json\n{\n    \"activity_category\": \"research\",\n    \"focus_score\": 60,\n    \"description\": \"The user is conducting a Google search for \\\"loom alternatives\\\". They are likely researching alternative screen recording software options. There are multiple tabs open, including YouTube and potentially other work-related tabs (AnexSPOT, Yuki AI), which might slightly reduce focus.\"\n}\n```",
+      "activity_category": "research",
+      "focus_score": 60,
+      "file_size_bytes": 190393
+    },
+    {
+      "id": "1762752570.162587",
+      "filename": "10-59-29.png",
+      "file_path": "C:\\Users\\DELL\\Desktop\\LLM-OS\\data\\screenshots\\2025-11-10\\10-59-29.png",
+      "timestamp": "2025-11-10T10:59:29.960501",
+      "file_size_bytes": 218434
+    },
+    {
+      "id": "1762752569.960501",
+      "filename": "10-59-29.png",
+      "file_path": "C:\\Users\\DELL\\Desktop\\LLM-OS\\data\\screenshots\\2025-11-10\\10-59-29.png",
+      "timestamp": "2025-11-10T10:59:29.960501",
+      "app_name": null,
+      "window_title": null,
+      "ai_analysis": "```json\n{\n    \"activity_category\": \"research\",\n    \"focus_score\": 60,\n    \"description\": \"The user is conducting research using Google Search. The search query is related to screen recording software, specifically looking for options that are used for tech launch videos on Twitter. The user is browsing search results related to screen recording software like Tella, OBS Studio, and other articles listing the best screen recorders.\"\n}\n```",
+      "activity_category": "research",
+      "focus_score": 60,
+      "file_size_bytes": 218434
+    },
+    {
+      "id": "1762752595.1774178",
+      "filename": "10-59-54.png",
+      "file_path": "C:\\Users\\DELL\\Desktop\\LLM-OS\\data\\screenshots\\2025-11-10\\10-59-54.png",
+      "timestamp": "2025-11-10T10:59:54.976914",
+      "file_size_bytes": 207204
+    },
+    {
+      "id": "1762752594.976914",
+      "filename": "10-59-54.png",
+      "file_path": "C:\\Users\\DELL\\Desktop\\LLM-OS\\data\\screenshots\\2025-11-10\\10-59-54.png",
+      "timestamp": "2025-11-10T10:59:54.976914",
+      "app_name": null,
+      "window_title": null,
+      "ai_analysis": "```json\n{\n    \"activity_category\": \"research\",\n    \"focus_score\": 65,\n    \"description\": \"The user is using Google Search. They have multiple tabs open, including YouTube and a search for \\\"what screen recoding software\\\". The current search query is \\\"famous mac sc\\\" and the user is presented with search suggestions. The search results include a Reddit thread about screen recording software and articles on how to record Twitter videos. The user appears to be researching screen recording software for Mac.\"\n}\n```",
+      "activity_category": "research",
+      "focus_score": 65,
+      "file_size_bytes": 207204
+    },
+    {
+      "id": "1762752824.6126933",
+      "filename": "11-03-44.png",
+      "file_path": "C:\\Users\\DELL\\Desktop\\LLM-OS\\data\\screenshots\\2025-11-10\\11-03-44.png",
+      "timestamp": "2025-11-10T11:03:44.083454",
+      "file_size_bytes": 277241
+    },
+    {
+      "id": "1762752824.083454",
+      "filename": "11-03-44.png",
+      "file_path": "C:\\Users\\DELL\\Desktop\\LLM-OS\\data\\screenshots\\2025-11-10\\11-03-44.png",
+      "timestamp": "2025-11-10T11:03:44.083454",
+      "app_name": null,
+      "window_title": null,
+      "ai_analysis": "```json\n{\n    \"activity_category\": \"research\",\n    \"focus_score\": 75,\n    \"description\": \"The user is interacting with an AI assistant named Yuki AI. They are giving the AI instructions to open Chrome, YouTube, and search for Minecraft videos. The interface shows a workflow breakdown, suggesting the user is testing or debugging the AI's task execution. The presence of multiple tabs related to screen recording suggests they might be documenting or troubleshooting the AI's actions.\"\n}\n```",
+      "activity_category": "research",
+      "focus_score": 75,
+      "file_size_bytes": 277241
+    },
+    {
+      "id": "1762752873.6984572",
+      "filename": "11-04-33.png",
+      "file_path": "C:\\Users\\DELL\\Desktop\\LLM-OS\\data\\screenshots\\2025-11-10\\11-04-33.png",
+      "timestamp": "2025-11-10T11:04:33.411453",
+      "file_size_bytes": 263852
+    },
+    {
+      "id": "1762752873.411453",
+      "filename": "11-04-33.png",
+      "file_path": "C:\\Users\\DELL\\Desktop\\LLM-OS\\data\\screenshots\\2025-11-10\\11-04-33.png",
+      "timestamp": "2025-11-10T11:04:33.411453",
+      "app_name": null,
+      "window_title": null,
+      "ai_analysis": "```json\n{\n    \"activity_category\": \"work\",\n    \"focus_score\": 85,\n    \"description\": \"User is working in a code editor, viewing Javascript/Typescript code with syntax highlighting. The code appears to be related to voice mode functionality. The user is also running a local development server and has a terminal open, suggesting active development and debugging. There is also a chat window open, possibly for communication related to the project.\"\n}\n```",
+      "activity_category": "work",
+      "focus_score": 85,
+      "file_size_bytes": 263852
+    },
+    {
+      "id": "1762752899.7572124",
+      "filename": "11-04-58.png",
+      "file_path": "C:\\Users\\DELL\\Desktop\\LLM-OS\\data\\screenshots\\2025-11-10\\11-04-58.png",
+      "timestamp": "2025-11-10T11:04:58.240873",
+      "file_size_bytes": 360654
+    },
+    {
+      "id": "1762752898.240873",
+      "filename": "11-04-58.png",
+      "file_path": "C:\\Users\\DELL\\Desktop\\LLM-OS\\data\\screenshots\\2025-11-10\\11-04-58.png",
+      "timestamp": "2025-11-10T11:04:58.240873",
+      "app_name": null,
+      "window_title": null,
+      "ai_analysis": "```json\n{\n    \"activity_category\": \"work\",\n    \"focus_score\": 75,\n    \"description\": \"The user is configuring settings for an application, likely related to AI features such as screenshot analysis, activity tracking, vision mode, conversation mode, and text-to-speech. They are also adjusting audio settings. The presence of 'localhost:3000' in the URL suggests this is a development or testing environment.\"\n}\n```",
+      "activity_category": "work",
+      "focus_score": 75,
+      "file_size_bytes": 360654
+    },
+    {
+      "id": "1762753177.0895672",
+      "filename": "11-09-36.png",
+      "file_path": "C:\\Users\\DELL\\Desktop\\LLM-OS\\data\\screenshots\\2025-11-10\\11-09-36.png",
+      "timestamp": "2025-11-10T11:09:36.798463",
+      "file_size_bytes": 206594
+    },
+    {
+      "id": "1762753176.798463",
+      "filename": "11-09-36.png",
+      "file_path": "C:\\Users\\DELL\\Desktop\\LLM-OS\\data\\screenshots\\2025-11-10\\11-09-36.png",
+      "timestamp": "2025-11-10T11:09:36.798463",
+      "app_name": null,
+      "window_title": null,
+      "ai_analysis": "```json\n{\n    \"activity_category\": \"browsing\",\n    \"focus_score\": 40,\n    \"description\": \"The user is browsing the React Bits website, specifically looking at different background options. The page displays a 'Faulty Terminal' background with a humorous message. The user is likely exploring design options or looking for inspiration, rather than engaged in focused work.\"\n}\n```",
+      "activity_category": "browsing",
+      "focus_score": 40,
+      "file_size_bytes": 206594
+    },
+    {
+      "id": "1762753202.917903",
+      "filename": "11-10-02.png",
+      "file_path": "C:\\Users\\DELL\\Desktop\\LLM-OS\\data\\screenshots\\2025-11-10\\11-10-02.png",
+      "timestamp": "2025-11-10T11:10:02.522839",
+      "file_size_bytes": 485224
+    },
+    {
+      "id": "1762753202.522839",
+      "filename": "11-10-02.png",
+      "file_path": "C:\\Users\\DELL\\Desktop\\LLM-OS\\data\\screenshots\\2025-11-10\\11-10-02.png",
+      "timestamp": "2025-11-10T11:10:02.522839",
+      "app_name": null,
+      "window_title": null,
+      "ai_analysis": "```json\n{\n    \"activity_category\": \"research\",\n    \"focus_score\": 65,\n    \"description\": \"The user is browsing a website called React Bits, specifically looking at different background effects, in this case 'Waves'. They are likely researching UI elements or looking for inspiration for a project. The focus score is moderate as it involves browsing and exploration rather than deep work.\"\n}\n```",
+      "activity_category": "research",
+      "focus_score": 65,
+      "file_size_bytes": 485224
+    },
+    {
+      "id": "1762756159.8479488",
+      "filename": "11-59-15.png",
+      "file_path": "C:\\Users\\DELL\\Desktop\\LLM-OS\\data\\screenshots\\2025-11-10\\11-59-15.png",
+      "timestamp": "2025-11-10T11:59:15.941560",
+      "file_size_bytes": 1383520
+    },
+    {
+      "id": "1762756155.94156",
+      "filename": "11-59-15.png",
+      "file_path": "C:\\Users\\DELL\\Desktop\\LLM-OS\\data\\screenshots\\2025-11-10\\11-59-15.png",
+      "timestamp": "2025-11-10T11:59:15.941560",
+      "app_name": null,
+      "window_title": null,
+      "ai_analysis": "```json\n{\n    \"activity_category\": \"communication\",\n    \"focus_score\": 60,\n    \"description\": \"The user is interacting with an AI assistant named Yuki, likely to automate tasks or control their system. The focus score is moderate as the user is initiating a conversation, but the potential for focused work depends on the subsequent interaction.\"\n}\n```",
+      "activity_category": "communication",
+      "focus_score": 60,
+      "file_size_bytes": 1383520
+    },
+    {
+      "id": "1762756363.1352131",
+      "filename": "12-02-40.png",
+      "file_path": "C:\\Users\\DELL\\Desktop\\LLM-OS\\data\\screenshots\\2025-11-10\\12-02-40.png",
+      "timestamp": "2025-11-10T12:02:40.016157",
+      "file_size_bytes": 1356264
+    },
+    {
+      "id": "1762756360.016157",
+      "filename": "12-02-40.png",
+      "file_path": "C:\\Users\\DELL\\Desktop\\LLM-OS\\data\\screenshots\\2025-11-10\\12-02-40.png",
+      "timestamp": "2025-11-10T12:02:40.016157",
+      "app_name": null,
+      "window_title": null,
+      "ai_analysis": "```json\n{\n    \"activity_category\": \"communication\",\n    \"focus_score\": 60,\n    \"description\": \"The user is interacting with an AI assistant named Yuki in a web browser. The AI is prompting the user to give commands using voice or text. The user is likely exploring the capabilities of the AI assistant, which can automate Windows tasks, open applications, or control the system.\"\n}\n```",
+      "activity_category": "communication",
+      "focus_score": 60,
+      "file_size_bytes": 1356264
+    },
+    {
+      "id": "1762756418.1494985",
+      "filename": "12-03-36.png",
+      "file_path": "C:\\Users\\DELL\\Desktop\\LLM-OS\\data\\screenshots\\2025-11-10\\12-03-36.png",
+      "timestamp": "2025-11-10T12:03:36.902218",
+      "file_size_bytes": 775032
+    },
+    {
+      "id": "1762756416.902218",
+      "filename": "12-03-36.png",
+      "file_path": "C:\\Users\\DELL\\Desktop\\LLM-OS\\data\\screenshots\\2025-11-10\\12-03-36.png",
+      "timestamp": "2025-11-10T12:03:36.902218",
+      "app_name": null,
+      "window_title": null,
+      "ai_analysis": "```json\n{\n    \"activity_category\": \"browsing\",\n    \"focus_score\": 30,\n    \"description\": \"User is setting up or managing Chrome profiles. The window shows the 'Who's using Chrome?' screen, allowing the user to select a profile or add a new one. There's also a Yuki AI window open, suggesting potential interaction with an AI assistant, but the Chrome profile setup is the primary focus.\"\n}\n```",
+      "activity_category": "browsing",
+      "focus_score": 30,
+      "file_size_bytes": 775032
+    },
+    {
+      "id": "1762757966.5969875",
+      "filename": "12-29-26.png",
+      "file_path": "C:\\Users\\DELL\\Desktop\\LLM-OS\\data\\screenshots\\2025-11-10\\12-29-26.png",
+      "timestamp": "2025-11-10T12:29:26.217214",
+      "file_size_bytes": 337916
+    },
+    {
+      "id": "1762757966.217214",
+      "filename": "12-29-26.png",
+      "file_path": "C:\\Users\\DELL\\Desktop\\LLM-OS\\data\\screenshots\\2025-11-10\\12-29-26.png",
+      "timestamp": "2025-11-10T12:29:26.217214",
+      "app_name": null,
+      "window_title": null,
+      "ai_analysis": "```json\n{\n    \"activity_category\": \"work\",\n    \"focus_score\": 85,\n    \"description\": \"User is working on a programming task. They are viewing and editing a TypeScript/JSX file named 'calendar.tsx' within a code editor. The code appears to be related to a calendar component, likely using React. The user is also viewing the terminal output, which shows the status of a Next.js development server. There is also a notes panel on the right, indicating that the user is following a plan or instructions.\"\n}\n```",
+      "activity_category": "work",
+      "focus_score": 85,
+      "file_size_bytes": 337916
+    },
+    {
+      "id": "1762758270.3280535",
+      "filename": "12-34-30.png",
+      "file_path": "C:\\Users\\DELL\\Desktop\\LLM-OS\\data\\screenshots\\2025-11-10\\12-34-30.png",
+      "timestamp": "2025-11-10T12:34:30.170790",
+      "file_size_bytes": 94397
+    },
+    {
+      "id": "1762758270.17079",
+      "filename": "12-34-30.png",
+      "file_path": "C:\\Users\\DELL\\Desktop\\LLM-OS\\data\\screenshots\\2025-11-10\\12-34-30.png",
+      "timestamp": "2025-11-10T12:34:30.170790",
+      "app_name": null,
+      "window_title": null,
+      "ai_analysis": "```json\n{\n    \"activity_category\": \"entertainment\",\n    \"focus_score\": 20,\n    \"description\": \"The user is browsing YouTube. Multiple tabs are open, including what appear to be work-related tabs (React Bits, Yuki AI). The user is likely taking a break or procrastinating.\"\n}\n```",
+      "activity_category": "entertainment",
+      "focus_score": 20,
+      "file_size_bytes": 94397
+    },
+    {
+      "id": "1762758573.3137553",
+      "filename": "12-39-33.png",
+      "file_path": "C:\\Users\\DELL\\Desktop\\LLM-OS\\data\\screenshots\\2025-11-10\\12-39-33.png",
+      "timestamp": "2025-11-10T12:39:33.012848",
+      "file_size_bytes": 346138
+    },
+    {
+      "id": "1762758573.012848",
+      "filename": "12-39-33.png",
+      "file_path": "C:\\Users\\DELL\\Desktop\\LLM-OS\\data\\screenshots\\2025-11-10\\12-39-33.png",
+      "timestamp": "2025-11-10T12:39:33.012848",
+      "app_name": null,
+      "window_title": null,
+      "ai_analysis": "```json\n{\n    \"activity_category\": \"browsing\",\n    \"focus_score\": 30,\n    \"description\": \"The user is browsing the \\\"What's New in Chrome\\\" page, specifically reading about the 'Have Chrome read pages aloud' feature. This suggests they are exploring new features or updates in the Chrome browser.\"\n}\n```",
+      "activity_category": "browsing",
+      "focus_score": 30,
+      "file_size_bytes": 346138
+    },
+    {
+      "id": "1762758878.4547348",
+      "filename": "12-44-36.png",
+      "file_path": "C:\\Users\\DELL\\Desktop\\LLM-OS\\data\\screenshots\\2025-11-10\\12-44-36.png",
+      "timestamp": "2025-11-10T12:44:36.461738",
+      "file_size_bytes": 1306998
+    },
+    {
+      "id": "1762758876.461738",
+      "filename": "12-44-36.png",
+      "file_path": "C:\\Users\\DELL\\Desktop\\LLM-OS\\data\\screenshots\\2025-11-10\\12-44-36.png",
+      "timestamp": "2025-11-10T12:44:36.461738",
+      "app_name": "Downloads - File Explorer",
+      "window_title": "Downloads - File Explorer",
+      "ai_analysis": "```json\n{\n    \"activity_category\": \"other\",\n    \"focus_score\": 60,\n    \"description\": \"The user is interacting with an AI assistant named Yuki AI, likely to automate a task. The user asked the AI to find and open a document named 'aicte' in the downloads folder. The AI responded that the file was not found and asked for confirmation of the filename and location. The user is likely troubleshooting or refining their request to the AI.\"\n}\n```",
+      "activity_category": "other",
+      "focus_score": 60,
+      "file_size_bytes": 1306998
+    },
+    {
+      "id": "1762759181.7895539",
+      "filename": "12-49-41.png",
+      "file_path": "C:\\Users\\DELL\\Desktop\\LLM-OS\\data\\screenshots\\2025-11-10\\12-49-41.png",
+      "timestamp": "2025-11-10T12:49:41.514906",
+      "file_size_bytes": 312279
+    },
+    {
+      "id": "1762759181.514906",
+      "filename": "12-49-41.png",
+      "file_path": "C:\\Users\\DELL\\Desktop\\LLM-OS\\data\\screenshots\\2025-11-10\\12-49-41.png",
+      "timestamp": "2025-11-10T12:49:41.514906",
+      "app_name": null,
+      "window_title": null,
+      "ai_analysis": "```json\n{\n    \"activity_category\": \"work\",\n    \"focus_score\": 85,\n    \"description\": \"User is working in a code editor, viewing Python code with syntax highlighting. They are likely debugging or troubleshooting as there is a Google Gemini API quota/rate limit error displayed in a separate panel. The user is likely a software developer working on a project that uses the Gemini API.\"\n}\n```",
+      "activity_category": "work",
+      "focus_score": 85,
+      "file_size_bytes": 312279
+    },
+    {
+      "id": "1762759485.1905644",
+      "filename": "12-54-44.png",
+      "file_path": "C:\\Users\\DELL\\Desktop\\LLM-OS\\data\\screenshots\\2025-11-10\\12-54-44.png",
+      "timestamp": "2025-11-10T12:54:44.995502",
+      "file_size_bytes": 216872
+    },
+    {
+      "id": "1762759484.995502",
+      "filename": "12-54-44.png",
+      "file_path": "C:\\Users\\DELL\\Desktop\\LLM-OS\\data\\screenshots\\2025-11-10\\12-54-44.png",
+      "timestamp": "2025-11-10T12:54:44.995502",
+      "app_name": "SaranSrinivasanAicte  -  Compatibility Mode - Word",
+      "window_title": "SaranSrinivasanAicte  -  Compatibility Mode - Word",
+      "ai_analysis": "```json\n{\n    \"activity_category\": \"work\",\n    \"focus_score\": 90,\n    \"description\": \"The user is working on a document in Microsoft Word. The document appears to be a declaration or acknowledgement related to an AICTE Activity Point Programme, likely for a student at Sri Sairam College of Engineering. The user is likely editing or reviewing the document.\"\n}\n```",
+      "activity_category": "work",
+      "focus_score": 90,
+      "file_size_bytes": 216872
+    },
+    {
+      "id": "1762759788.5969064",
+      "filename": "12-59-47.png",
+      "file_path": "C:\\Users\\DELL\\Desktop\\LLM-OS\\data\\screenshots\\2025-11-10\\12-59-47.png",
+      "timestamp": "2025-11-10T12:59:47.869439",
+      "file_size_bytes": 319328
+    },
+    {
+      "id": "1762759787.869439",
+      "filename": "12-59-47.png",
+      "file_path": "C:\\Users\\DELL\\Desktop\\LLM-OS\\data\\screenshots\\2025-11-10\\12-59-47.png",
+      "timestamp": "2025-11-10T12:59:47.869439",
+      "app_name": "calendar.tsx - LLM-OS - Cursor",
+      "window_title": "calendar.tsx - LLM-OS - Cursor",
+      "ai_analysis": "```json\n{\n    \"activity_category\": \"research\",\n    \"focus_score\": 60,\n    \"description\": \"The user is browsing the FAQ section of the Yuki AI website, likely researching its features or troubleshooting. There are multiple tabs open, including a captive portal login page and a React Bits page, which suggests the user might be multitasking or has related research open.\"\n}\n```",
+      "activity_category": "research",
+      "focus_score": 60,
+      "file_size_bytes": 319328
+    }
+  ]
+}
